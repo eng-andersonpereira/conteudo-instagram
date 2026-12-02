@@ -8,3 +8,7 @@
 - 2026-11-29 motivação: Motivação te faz começar. Rotina é o que te faz continuar quando ninguém está olhando.
 - 2026-11-29 reflexão: Tem fase da vida que não é para florescer. É para criar raiz.
 - 2026-11-29 reflexão: Nem toda mudança faz barulho. Às vezes você só percebe que cresceu quando o que doía já não incomoda.
+- 2026-12-02 bom dia: Bom dia! Você não precisa vencer o dia inteiro agora. Só precisa vencer os próximos cinco minutos.
+- 2026-12-02 motivação: Ninguém vê os dias em que você foi sem vontade. Mas são exatamente esses dias que constroem o resultado.
+- 2026-12-02 reflexão: Algumas portas não se fecharam para te punir. Fecharam para você parar de insistir no lugar errado.
+- 2026-12-02 reflexão: Paz não é quando tudo dá certo. É quando você para de brigar com o que não depende de você.
