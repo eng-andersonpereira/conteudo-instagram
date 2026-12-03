@@ -12,3 +12,7 @@
 - 2026-12-02 motivação: Ninguém vê os dias em que você foi sem vontade. Mas são exatamente esses dias que constroem o resultado.
 - 2026-12-02 reflexão: Algumas portas não se fecharam para te punir. Fecharam para você parar de insistir no lugar errado.
 - 2026-12-02 reflexão: Paz não é quando tudo dá certo. É quando você para de brigar com o que não depende de você.
+- 2026-12-03 bom dia: Bom dia! O dia de hoje ainda está em branco. Escreva nele alguma coisa de que você vá se orgulhar à noite.
+- 2026-12-03 motivação: Promessa que você faz a si mesmo também é palavra dada. Cumpra, mesmo quando ninguém for cobrar.
+- 2026-12-03 tecnologia: Hoje eu entendi um conceito que semana passada parecia outra língua. Aprender devagar ainda é aprender.
+- 2026-12-03 relacionamentos: Quem gosta de você de verdade não some na sua fase ruim. É justamente nela que aparece.
