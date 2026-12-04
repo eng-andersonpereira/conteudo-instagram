@@ -16,3 +16,7 @@
 - 2026-12-03 motivação: Promessa que você faz a si mesmo também é palavra dada. Cumpra, mesmo quando ninguém for cobrar.
 - 2026-12-03 tecnologia: Hoje eu entendi um conceito que semana passada parecia outra língua. Aprender devagar ainda é aprender.
 - 2026-12-03 relacionamentos: Quem gosta de você de verdade não some na sua fase ruim. É justamente nela que aparece.
+- 2026-12-04 bom dia: Bom dia! Não espere o dia ficar bom para começar. Comece, e deixe que ele melhore no caminho.
+- 2026-12-04 motivação: Não é sobre fazer muito em um dia. É sobre não deixar o dia passar sem fazer nada.
+- 2026-12-04 reflexão: Você não está atrasado. Está no seu tempo, carregando coisas que ninguém vê.
+- 2026-12-04 reflexão: Saber o que você não aceita mais também é uma forma de crescer.
