@@ -20,3 +20,6 @@
 - 2026-12-04 motivação: Não é sobre fazer muito em um dia. É sobre não deixar o dia passar sem fazer nada.
 - 2026-12-04 reflexão: Você não está atrasado. Está no seu tempo, carregando coisas que ninguém vê.
 - 2026-12-04 reflexão: Saber o que você não aceita mais também é uma forma de crescer.
+- 2026-12-05 bom dia: Bom dia! Começar o dia cansado não é fracasso. Fracasso seria deixar o cansaço decidir o resto dele.
+- 2026-12-05 carrossel (motivação e disciplina): 4 sinais de que você está ficando mais disciplinado (mesmo sem perceber) | não espera a vontade; dia ruim não vira semana perdida; mostra em vez de anunciar; o pouco de todo dia vale mais que o muito de vez em quando
+- 2026-12-05 relacionamentos: Relação boa não é a que nunca tem problema. É aquela em que os dois escolhem resolver em vez de vencer.
