@@ -23,3 +23,6 @@
 - 2026-12-05 bom dia: Bom dia! Começar o dia cansado não é fracasso. Fracasso seria deixar o cansaço decidir o resto dele.
 - 2026-12-05 carrossel (motivação e disciplina): 4 sinais de que você está ficando mais disciplinado (mesmo sem perceber) | não espera a vontade; dia ruim não vira semana perdida; mostra em vez de anunciar; o pouco de todo dia vale mais que o muito de vez em quando
 - 2026-12-05 relacionamentos: Relação boa não é a que nunca tem problema. É aquela em que os dois escolhem resolver em vez de vencer.
+- 2026-12-06 bom dia: Bom dia! Domingo também conta. Descansar com intenção é parte do caminho, não uma pausa nele.
+- 2026-12-06 carrossel (tecnologia e carreira): 4 coisas que eu queria ter ouvido antes de começar a estudar programação | sentir-se burro faz parte; tutorial dá sensação de progresso, travar sozinho é que ensina; vida antes do código não foi tempo perdido (estrada, prazo, pressão); constância ganha de intensidade
+- 2026-12-06 reflexão: Tem coisa que não melhora com o tempo. Melhora com a decisão que você vem adiando.
