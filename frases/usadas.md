@@ -26,3 +26,6 @@
 - 2026-12-06 bom dia: Bom dia! Domingo também conta. Descansar com intenção é parte do caminho, não uma pausa nele.
 - 2026-12-06 carrossel (tecnologia e carreira): 4 coisas que eu queria ter ouvido antes de começar a estudar programação | sentir-se burro faz parte; tutorial dá sensação de progresso, travar sozinho é que ensina; vida antes do código não foi tempo perdido (estrada, prazo, pressão); constância ganha de intensidade
 - 2026-12-06 reflexão: Tem coisa que não melhora com o tempo. Melhora com a decisão que você vem adiando.
+- 2026-12-07 bom dia: Bom dia! A semana não começa quando você se sente pronto. Começa quando você faz a primeira coisa mesmo sem estar.
+- 2026-12-07 carrossel (reflexão e vida): O que ninguém te conta sobre amadurecer | perder gente sem briga, só caminhos diferentes; parar de explicar tudo; saudade de versões suas que não voltam; descansar deixa de parecer preguiça
+- 2026-12-07 relacionamentos: Amor que vale a pena não te deixa adivinhando. Ele aparece nas pequenas coisas, todo dia.
