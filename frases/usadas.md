@@ -29,3 +29,6 @@
 - 2026-12-07 bom dia: Bom dia! A semana não começa quando você se sente pronto. Começa quando você faz a primeira coisa mesmo sem estar.
 - 2026-12-07 carrossel (reflexão e vida): O que ninguém te conta sobre amadurecer | perder gente sem briga, só caminhos diferentes; parar de explicar tudo; saudade de versões suas que não voltam; descansar deixa de parecer preguiça
 - 2026-12-07 relacionamentos: Amor que vale a pena não te deixa adivinhando. Ele aparece nas pequenas coisas, todo dia.
+- 2026-12-08 bom dia: Bom dia! Você não precisa de uma vida nova. Precisa de um dia bem vivido. Depois, de outro.
+- 2026-12-08 carrossel (motivação e disciplina): 4 desculpas que estão travando a sua vida (e você nem percebe) | "amanhã eu começo"; "não tenho tempo" (10 min/dia); "preciso me preparar mais" (preparo vem fazendo); "já passou da minha hora" (estudar programação depois da estrada)
+- 2026-12-08 reflexão: Às vezes a resposta que você procura não está em pensar mais. Está em parar de fingir que não sabe.
