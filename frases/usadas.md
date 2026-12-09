@@ -32,3 +32,6 @@
 - 2026-12-08 bom dia: Bom dia! Você não precisa de uma vida nova. Precisa de um dia bem vivido. Depois, de outro.
 - 2026-12-08 carrossel (motivação e disciplina): 4 desculpas que estão travando a sua vida (e você nem percebe) | "amanhã eu começo"; "não tenho tempo" (10 min/dia); "preciso me preparar mais" (preparo vem fazendo); "já passou da minha hora" (estudar programação depois da estrada)
 - 2026-12-08 reflexão: Às vezes a resposta que você procura não está em pensar mais. Está em parar de fingir que não sabe.
+- 2026-12-09 bom dia: Bom dia! Hoje, faça uma coisa que o seu eu de daqui a um ano vai agradecer. Pode ser pequena.
+- 2026-12-09 carrossel (tecnologia e carreira): 4 verdades sobre mudar de carreira que eu só aprendi tentando | explicar a escolha várias vezes, sem precisar convencer; medo diminui fazendo (ainda travo em código simples); estudar cansado é regra, usar os 20 min que sobram; não comparar seu começo com o meio dos outros
+- 2026-12-09 relacionamentos: Às vezes a pessoa certa não é a que te tira o fôlego. É a que te deixa respirar em paz.
