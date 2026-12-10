@@ -35,3 +35,6 @@
 - 2026-12-09 bom dia: Bom dia! Hoje, faça uma coisa que o seu eu de daqui a um ano vai agradecer. Pode ser pequena.
 - 2026-12-09 carrossel (tecnologia e carreira): 4 verdades sobre mudar de carreira que eu só aprendi tentando | explicar a escolha várias vezes, sem precisar convencer; medo diminui fazendo (ainda travo em código simples); estudar cansado é regra, usar os 20 min que sobram; não comparar seu começo com o meio dos outros
 - 2026-12-09 relacionamentos: Às vezes a pessoa certa não é a que te tira o fôlego. É a que te deixa respirar em paz.
+- 2026-12-10 bom dia: Bom dia! Você já atravessou dias que achou que não ia aguentar. Hoje também dá.
+- 2026-12-10 carrossel (reflexão e vida): 4 coisas que eu demorei para entender sobre a vida (e talvez você também) | nem todo aplauso é torcida, nem todo silêncio é contra; dizer não sem culpa é se respeitar; a vida não espera você estar pronto; comparação rouba a alegria do que você já pediu
+- 2026-12-10 reflexão: Nem tudo que você perdeu era seu. Algumas coisas só passaram pela sua vida para te ensinar a soltar.
