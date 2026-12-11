@@ -38,3 +38,6 @@
 - 2026-12-10 bom dia: Bom dia! Você já atravessou dias que achou que não ia aguentar. Hoje também dá.
 - 2026-12-10 carrossel (reflexão e vida): 4 coisas que eu demorei para entender sobre a vida (e talvez você também) | nem todo aplauso é torcida, nem todo silêncio é contra; dizer não sem culpa é se respeitar; a vida não espera você estar pronto; comparação rouba a alegria do que você já pediu
 - 2026-12-10 reflexão: Nem tudo que você perdeu era seu. Algumas coisas só passaram pela sua vida para te ensinar a soltar.
+- 2026-12-11 bom dia: Bom dia! Quem chegou até a sexta-feira tentando já fez mais do que quem passou a semana esperando o momento certo.
+- 2026-12-11 carrossel (motivação e disciplina): O que ninguém te conta sobre disciplina (e que eu aprendi na marra) | não é ser rígido, é voltar rápido depois de falhar; não depende de acordar às 5h, depende de saber a única coisa que não pode ficar pra amanhã; tirar a decisão do caminho (mesmo horário, mesmo lugar); ela constrói a confiança, não vem depois dela
+- 2026-12-11 relacionamentos: Quem se importa com você não precisa ser lembrado o tempo todo de que você existe.
