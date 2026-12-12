@@ -41,3 +41,6 @@
 - 2026-12-11 bom dia: Bom dia! Quem chegou até a sexta-feira tentando já fez mais do que quem passou a semana esperando o momento certo.
 - 2026-12-11 carrossel (motivação e disciplina): O que ninguém te conta sobre disciplina (e que eu aprendi na marra) | não é ser rígido, é voltar rápido depois de falhar; não depende de acordar às 5h, depende de saber a única coisa que não pode ficar pra amanhã; tirar a decisão do caminho (mesmo horário, mesmo lugar); ela constrói a confiança, não vem depois dela
 - 2026-12-11 relacionamentos: Quem se importa com você não precisa ser lembrado o tempo todo de que você existe.
+- 2026-12-12 bom dia: Bom dia! Sábado não é para correr atrás do atraso da semana. É para lembrar por que você começou.
+- 2026-12-12 carrossel (tecnologia e carreira): 4 erros que eu cometi no começo da programação (pra você não repetir) | várias linguagens ao mesmo tempo; copiar código sem entender; vergonha de perguntar; só assistir aula sem construir nada
+- 2026-12-12 reflexão: Tem dias em que o maior avanço é não voltar para o lugar de onde você lutou tanto para sair.
