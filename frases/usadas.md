@@ -44,3 +44,6 @@
 - 2026-12-12 bom dia: Bom dia! Sábado não é para correr atrás do atraso da semana. É para lembrar por que você começou.
 - 2026-12-12 carrossel (tecnologia e carreira): 4 erros que eu cometi no começo da programação (pra você não repetir) | várias linguagens ao mesmo tempo; copiar código sem entender; vergonha de perguntar; só assistir aula sem construir nada
 - 2026-12-12 reflexão: Tem dias em que o maior avanço é não voltar para o lugar de onde você lutou tanto para sair.
+- 2026-12-13 bom dia: Bom dia! Hoje não precisa ser perfeito. Só precisa ser mais um dia em que você não desistiu de você.
+- 2026-12-13 carrossel (reflexão e vida): 4 sinais de que você está se curando (mesmo que ainda doa) | lembra do que aconteceu mas fala sem desmoronar; parou de procurar culpados e pensa no daqui pra frente; alegria nas coisas simples sem culpa por estar bem; voltou a fazer planos pequenos, mas seus
+- 2026-12-13 relacionamentos: Conversa difícil feita com carinho salva mais relação do que mil silêncios para evitar briga.
