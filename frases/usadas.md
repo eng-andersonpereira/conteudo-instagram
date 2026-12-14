@@ -47,3 +47,6 @@
 - 2026-12-13 bom dia: Bom dia! Hoje não precisa ser perfeito. Só precisa ser mais um dia em que você não desistiu de você.
 - 2026-12-13 carrossel (reflexão e vida): 4 sinais de que você está se curando (mesmo que ainda doa) | lembra do que aconteceu mas fala sem desmoronar; parou de procurar culpados e pensa no daqui pra frente; alegria nas coisas simples sem culpa por estar bem; voltou a fazer planos pequenos, mas seus
 - 2026-12-13 relacionamentos: Conversa difícil feita com carinho salva mais relação do que mil silêncios para evitar briga.
+- 2026-12-14 bom dia: Bom dia! Seja hoje, para alguém, a pessoa que você queria ter por perto nos seus dias mais difíceis.
+- 2026-12-14 carrossel (motivação e disciplina): 3 perguntas para fazer antes de desistir de alguma coisa | quero parar ou só estou cansado?; o que vou sentir daqui a um ano se parar hoje?; dá pra fazer menor em vez de largar?; fechamento: não decida no meio da tempestade
+- 2026-12-14 reflexão: Algumas pessoas vão lembrar de você pela sua versão antiga. Tudo bem. Você não precisa provar a ninguém que mudou.
