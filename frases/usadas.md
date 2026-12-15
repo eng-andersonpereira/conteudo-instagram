@@ -50,3 +50,6 @@
 - 2026-12-14 bom dia: Bom dia! Seja hoje, para alguém, a pessoa que você queria ter por perto nos seus dias mais difíceis.
 - 2026-12-14 carrossel (motivação e disciplina): 3 perguntas para fazer antes de desistir de alguma coisa | quero parar ou só estou cansado?; o que vou sentir daqui a um ano se parar hoje?; dá pra fazer menor em vez de largar?; fechamento: não decida no meio da tempestade
 - 2026-12-14 reflexão: Algumas pessoas vão lembrar de você pela sua versão antiga. Tudo bem. Você não precisa provar a ninguém que mudou.
+- 2026-12-15 bom dia: Bom dia! Ninguém precisa saber o quanto custou para você levantar hoje. Basta você saber que levantou.
+- 2026-12-15 carrossel (tecnologia e carreira): Eu era caminhoneiro. Hoje estudo programação. 4 lições da estrada que me salvam no código | viagem longa se faz por trecho (quebrar o problema); conferir o caminhão antes de sair (ler a mensagem de erro com calma); ninguém viaja sozinho, rádio avisando do buraco (estudar com outras pessoas); chuva atrasa mas não cancela (semana ruim: diminui e segue); fechamento: ninguém recomeça do zero
+- 2026-12-15 relacionamentos: Você não precisa diminuir quem você é para caber na vida de alguém. Quem é para ficar abre espaço.
