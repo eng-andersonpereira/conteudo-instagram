@@ -53,3 +53,6 @@
 - 2026-12-15 bom dia: Bom dia! Ninguém precisa saber o quanto custou para você levantar hoje. Basta você saber que levantou.
 - 2026-12-15 carrossel (tecnologia e carreira): Eu era caminhoneiro. Hoje estudo programação. 4 lições da estrada que me salvam no código | viagem longa se faz por trecho (quebrar o problema); conferir o caminhão antes de sair (ler a mensagem de erro com calma); ninguém viaja sozinho, rádio avisando do buraco (estudar com outras pessoas); chuva atrasa mas não cancela (semana ruim: diminui e segue); fechamento: ninguém recomeça do zero
 - 2026-12-15 relacionamentos: Você não precisa diminuir quem você é para caber na vida de alguém. Quem é para ficar abre espaço.
+- 2026-12-16 bom dia: Bom dia! Faltam poucos dias para o ano acabar, mas ainda dá tempo de terminar alguma coisa que você começou.
+- 2026-12-16 carrossel (reflexão e vida): 3 conversas que você precisa ter com você mesmo antes de o ano acabar | o que carreguei que não era meu (culpa, cobrança, problema dos outros); quem ficou do meu lado quando apertou (agradecer antes do Natal); o que fiz de bom e não comemorei (lista do que deu certo); fechamento: o ano não precisa ter sido perfeito para ter valido a pena
+- 2026-12-16 reflexão: Tem fase da vida que não é para entender. É para atravessar. O entendimento vem depois, quando você olha para trás.
