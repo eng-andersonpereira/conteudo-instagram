@@ -56,3 +56,6 @@
 - 2026-12-16 bom dia: Bom dia! Faltam poucos dias para o ano acabar, mas ainda dá tempo de terminar alguma coisa que você começou.
 - 2026-12-16 carrossel (reflexão e vida): 3 conversas que você precisa ter com você mesmo antes de o ano acabar | o que carreguei que não era meu (culpa, cobrança, problema dos outros); quem ficou do meu lado quando apertou (agradecer antes do Natal); o que fiz de bom e não comemorei (lista do que deu certo); fechamento: o ano não precisa ter sido perfeito para ter valido a pena
 - 2026-12-16 reflexão: Tem fase da vida que não é para entender. É para atravessar. O entendimento vem depois, quando você olha para trás.
+- 2026-12-17 bom dia: Bom dia! Quinta-feira é quando a vontade de largar aparece. E é também quando quem continua começa a fazer diferença.
+- 2026-12-17 carrossel (motivação e disciplina): Antes de escrever suas metas de 2027, leia isso: 4 tipos de meta que parecem boas, mas te sabotam | meta sem data e sem hora (desejo x plano); meta que depende só do resultado (controla mandar currículos, não ser chamado); meta para impressionar (story); dez metas ao mesmo tempo; fechamento: meta boa é a que você ainda cumpre em março
+- 2026-12-17 relacionamentos: Gostar de alguém é fácil. Difícil é continuar escolhendo essa pessoa nos dias em que ela não está fácil de amar.
