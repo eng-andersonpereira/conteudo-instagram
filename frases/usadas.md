@@ -59,3 +59,6 @@
 - 2026-12-17 bom dia: Bom dia! Quinta-feira é quando a vontade de largar aparece. E é também quando quem continua começa a fazer diferença.
 - 2026-12-17 carrossel (motivação e disciplina): Antes de escrever suas metas de 2027, leia isso: 4 tipos de meta que parecem boas, mas te sabotam | meta sem data e sem hora (desejo x plano); meta que depende só do resultado (controla mandar currículos, não ser chamado); meta para impressionar (story); dez metas ao mesmo tempo; fechamento: meta boa é a que você ainda cumpre em março
 - 2026-12-17 relacionamentos: Gostar de alguém é fácil. Difícil é continuar escolhendo essa pessoa nos dias em que ela não está fácil de amar.
+- 2026-12-18 bom dia: Bom dia! Se ninguém te falou isso esta semana: dá para ver o quanto você está se esforçando.
+- 2026-12-18 carrossel (tecnologia e carreira): Quer entrar na tecnologia e não sabe por onde começar? 4 perguntas para responder antes de comprar qualquer curso | o que gostaria de construir; quanto tempo tem de verdade (semana normal, não a perfeita); já experimentou de graça (gostar da prática, não só da ideia); para quem vai explicar o que aprendeu; fechamento: ninguém precisa ter todas as respostas para dar o primeiro passo
+- 2026-12-18 reflexão: Um dia você vai sentir saudade da rotina que hoje te cansa. Da casa cheia, do barulho, de quem ainda te liga.
