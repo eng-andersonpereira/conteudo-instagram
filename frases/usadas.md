@@ -62,3 +62,6 @@
 - 2026-12-18 bom dia: Bom dia! Se ninguém te falou isso esta semana: dá para ver o quanto você está se esforçando.
 - 2026-12-18 carrossel (tecnologia e carreira): Quer entrar na tecnologia e não sabe por onde começar? 4 perguntas para responder antes de comprar qualquer curso | o que gostaria de construir; quanto tempo tem de verdade (semana normal, não a perfeita); já experimentou de graça (gostar da prática, não só da ideia); para quem vai explicar o que aprendeu; fechamento: ninguém precisa ter todas as respostas para dar o primeiro passo
 - 2026-12-18 reflexão: Um dia você vai sentir saudade da rotina que hoje te cansa. Da casa cheia, do barulho, de quem ainda te liga.
+- 2026-12-19 bom dia: Bom dia! Hoje, tenha com você a mesma paciência que você tem com todo mundo.
+- 2026-12-19 carrossel (reflexão e vida): 4 coisas que ninguém te conta sobre o fim de ano (mas quase todo mundo sente) | mesa cheia lembra a cadeira vazia; amar a família e voltar cansado do encontro; foto da festa dos outros é só um recorte; quem organiza tudo também quer ouvir "e você, está bem?"; fechamento: se dezembro pesa, não tem nada de errado com você
+- 2026-12-19 relacionamentos: Repare em quem fica feliz quando dá certo para você. Na hora ruim, muita gente ajuda. Na hora boa, poucos comemoram de verdade.
