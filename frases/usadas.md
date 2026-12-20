@@ -65,3 +65,6 @@
 - 2026-12-19 bom dia: Bom dia! Hoje, tenha com você a mesma paciência que você tem com todo mundo.
 - 2026-12-19 carrossel (reflexão e vida): 4 coisas que ninguém te conta sobre o fim de ano (mas quase todo mundo sente) | mesa cheia lembra a cadeira vazia; amar a família e voltar cansado do encontro; foto da festa dos outros é só um recorte; quem organiza tudo também quer ouvir "e você, está bem?"; fechamento: se dezembro pesa, não tem nada de errado com você
 - 2026-12-19 relacionamentos: Repare em quem fica feliz quando dá certo para você. Na hora ruim, muita gente ajuda. Na hora boa, poucos comemoram de verdade.
+- 2026-12-20 bom dia: Bom dia! O descanso que você vive adiando também é compromisso. Hoje, cumpra esse sem pedir desculpa a ninguém.
+- 2026-12-20 carrossel (motivação e disciplina): 4 hábitos pequenos que ninguém elogia, mas que mudam a sua vida em silêncio | deixar pronto na noite anterior; celular longe na primeira meia hora do dia; terminar o que está quase pronto (90%); anotar uma coisa que você fez no dia; fechamento: ninguém vai aplaudir, mas a sua vida vai sentir
+- 2026-12-20 reflexão: Ninguém avisa quando é a última vez. O último colo, a última conversa na calçada. Por isso, hoje, demore um pouco mais no abraço.
