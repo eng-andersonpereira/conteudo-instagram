@@ -68,3 +68,6 @@
 - 2026-12-20 bom dia: Bom dia! O descanso que você vive adiando também é compromisso. Hoje, cumpra esse sem pedir desculpa a ninguém.
 - 2026-12-20 carrossel (motivação e disciplina): 4 hábitos pequenos que ninguém elogia, mas que mudam a sua vida em silêncio | deixar pronto na noite anterior; celular longe na primeira meia hora do dia; terminar o que está quase pronto (90%); anotar uma coisa que você fez no dia; fechamento: ninguém vai aplaudir, mas a sua vida vai sentir
 - 2026-12-20 reflexão: Ninguém avisa quando é a última vez. O último colo, a última conversa na calçada. Por isso, hoje, demore um pouco mais no abraço.
+- 2026-12-21 bom dia: Bom dia! Se o ano não saiu como você planejou, olhe de novo: você também não é mais a mesma pessoa que fez aqueles planos.
+- 2026-12-21 carrossel (tecnologia e carreira): Você já pensa como programador e nem sabe: 4 provas do seu dia a dia | receita de bolo é algoritmo; "se chover, levo guarda-chuva" é condição; mexer o brigadeiro até desgrudar é laço de repetição; internet caiu, testar por partes é procurar o erro; fechamento: programar não é coisa de gênio
+- 2026-12-21 relacionamentos: O melhor presente é descobrir que alguém lembrou de uma coisa que você comentou só uma vez.
