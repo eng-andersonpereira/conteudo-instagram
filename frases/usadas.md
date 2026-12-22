@@ -71,3 +71,6 @@
 - 2026-12-21 bom dia: Bom dia! Se o ano não saiu como você planejou, olhe de novo: você também não é mais a mesma pessoa que fez aqueles planos.
 - 2026-12-21 carrossel (tecnologia e carreira): Você já pensa como programador e nem sabe: 4 provas do seu dia a dia | receita de bolo é algoritmo; "se chover, levo guarda-chuva" é condição; mexer o brigadeiro até desgrudar é laço de repetição; internet caiu, testar por partes é procurar o erro; fechamento: programar não é coisa de gênio
 - 2026-12-21 relacionamentos: O melhor presente é descobrir que alguém lembrou de uma coisa que você comentou só uma vez.
+- 2026-12-22 bom dia: Bom dia! Não deixe para o ano que vem a gentileza que você pode fazer hoje. Uma mensagem já muda o dia de alguém.
+- 2026-12-22 carrossel (reflexão e vida): O que muda quando você para de tentar agradar todo mundo (e ninguém te avisa) | algumas pessoas se afastam porque você deixou de ser conveniente; o "não" ganha peso e o "sim" fica verdadeiro; para de ensaiar conversas antes de dormir; descobre quem gostava de você e quem gostava do que você fazia; fechamento: agradar todo mundo cansa, ser você com respeito liberta
+- 2026-12-22 reflexão: Nem sempre quem fica quieto está bem. Às vezes só cansou de explicar o que sente para quem não quer entender.
