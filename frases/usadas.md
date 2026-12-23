@@ -74,3 +74,6 @@
 - 2026-12-22 bom dia: Bom dia! Não deixe para o ano que vem a gentileza que você pode fazer hoje. Uma mensagem já muda o dia de alguém.
 - 2026-12-22 carrossel (reflexão e vida): O que muda quando você para de tentar agradar todo mundo (e ninguém te avisa) | algumas pessoas se afastam porque você deixou de ser conveniente; o "não" ganha peso e o "sim" fica verdadeiro; para de ensaiar conversas antes de dormir; descobre quem gostava de você e quem gostava do que você fazia; fechamento: agradar todo mundo cansa, ser você com respeito liberta
 - 2026-12-22 reflexão: Nem sempre quem fica quieto está bem. Às vezes só cansou de explicar o que sente para quem não quer entender.
+- 2026-12-23 bom dia: Bom dia! Tem gente que se inspira em você em silêncio, sem você nem saber. Continue.
+- 2026-12-23 carrossel (motivação e disciplina): 4 coisas que eu PAREI de fazer e a minha constância mudou | parei de esperar segunda-feira ou janeiro para começar; parei de compensar falha fazendo o dobro; parei de contar o plano para todo mundo; parei de medir o dia pelo humor; fechamento: constância é parar de se sabotar no caminho
+- 2026-12-23 relacionamentos: Tem gente que te ama do jeito que sabe. Nem sempre é do jeito que você precisa, mas é inteiro.
