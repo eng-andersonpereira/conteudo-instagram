@@ -77,3 +77,6 @@
 - 2026-12-23 bom dia: Bom dia! Tem gente que se inspira em você em silêncio, sem você nem saber. Continue.
 - 2026-12-23 carrossel (motivação e disciplina): 4 coisas que eu PAREI de fazer e a minha constância mudou | parei de esperar segunda-feira ou janeiro para começar; parei de compensar falha fazendo o dobro; parei de contar o plano para todo mundo; parei de medir o dia pelo humor; fechamento: constância é parar de se sabotar no caminho
 - 2026-12-23 relacionamentos: Tem gente que te ama do jeito que sabe. Nem sempre é do jeito que você precisa, mas é inteiro.
+- 2026-12-24 bom dia: Bom dia! Véspera de Natal não pede casa perfeita nem mesa farta. Pede presença. Esteja inteiro onde você estiver hoje.
+- 2026-12-24 carrossel (tecnologia e carreira): Na ceia, alguém vai perguntar: "E a programação, já deu certo?" 4 respostas sinceras de quem ainda está aprendendo | ainda não, mas hoje entendo o que parecia outra língua; mudar de carreira não é atraso, é trocar de estrada; não sei consertar impressora, mas aprendo a resolver problemas; dá futuro, mas não é rápido nem mágico; fechamento: não precisa ter resposta pronta, só continuar
+- 2026-12-24 reflexão: Tem gente que vai passar este Natal com saudade de alguém. Se for você, tudo bem sentir. O amor não some só porque a pessoa não está.
