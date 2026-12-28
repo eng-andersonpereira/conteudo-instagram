@@ -89,3 +89,6 @@
 - 2026-12-27 bom dia: Bom dia! Você não precisa de um ano novo para virar uma pessoa nova. Precisa de um dia de cada vez, começando por este.
 - 2026-12-27 carrossel (tecnologia e carreira): 4 erros que eu cometi nos primeiros meses estudando programação (pra você não cometer) | achar que precisava entender tudo antes de praticar (aula atrás de aula); comparar meu começo com o meio de quem já trabalha; trocar de linguagem toda semana; ter vergonha de perguntar; fechamento: não está atrasado, está aprendendo errando
 - 2026-12-27 relacionamentos: Relação boa não é a que nunca tem briga. É a que, depois da briga, os dois ainda querem estar do mesmo lado.
+- 2026-12-28 bom dia: Bom dia! Última segunda-feira do ano. Você não precisa fechar 2026 com tudo resolvido. Só não desista de você no caminho.
+- 2026-12-28 carrossel (reflexão e vida): 4 sinais de que você amadureceu este ano (mesmo achando que ficou parado) | briga menos para ter razão (nem toda discussão vale a paz); percebe mais cedo o que não faz bem e se afasta antes; passou a gostar de dias calmos (tédio virou descanso); pede ajuda sem sentir que fracassou; fechamento: crescer nem sempre faz barulho
+- 2026-12-28 reflexão: Você não precisa levar para o ano novo tudo o que carregou neste. Algumas coisas podem ficar aqui.
