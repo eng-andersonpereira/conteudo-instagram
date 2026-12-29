@@ -92,3 +92,6 @@
 - 2026-12-28 bom dia: Bom dia! Última segunda-feira do ano. Você não precisa fechar 2026 com tudo resolvido. Só não desista de você no caminho.
 - 2026-12-28 carrossel (reflexão e vida): 4 sinais de que você amadureceu este ano (mesmo achando que ficou parado) | briga menos para ter razão (nem toda discussão vale a paz); percebe mais cedo o que não faz bem e se afasta antes; passou a gostar de dias calmos (tédio virou descanso); pede ajuda sem sentir que fracassou; fechamento: crescer nem sempre faz barulho
 - 2026-12-28 reflexão: Você não precisa levar para o ano novo tudo o que carregou neste. Algumas coisas podem ficar aqui.
+- 2026-12-29 bom dia: Bom dia! Quase fim de ano. Você não precisa correr atrás do ano inteiro hoje. Só faça bem feito o que estiver na sua frente.
+- 2026-12-29 carrossel (motivação e disciplina): 4 coisas para fazer nesta última semana do ano (o seu janeiro agradece) | resolver uma pendência pequena que te encara há meses; escolher UMA coisa para começar em janeiro, não dez; descansar de verdade (nenhum plano aguenta corpo no limite); reconhecer o quanto já caminhou; fechamento: janeiro começa no jeito que você termina dezembro
+- 2026-12-29 relacionamentos: Às vezes a pessoa não precisa de conselho. Precisa só de alguém que sente do lado e diga: estou aqui.
